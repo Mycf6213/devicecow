@@ -1,0 +1,10 @@
+{
+  "version": "1.3.3",
+  "url": "https://github.com/Mycf6213/devicecow/releases/download/v1.3.3/devicecow-1.3.3-x64-Setup.exe",
+  "sha256": "8049136290d1818a087dd0026cbb5f6555d41fd0ac494f18f07db1281c462fa6",
+  "notes": "客户端 1.3.3 / 采集端 1.1.0：采集端反向检测客户端在线状态",
+  "agentVersion": "1.1.0",
+  "agentUrl": "https://github.com/Mycf6213/devicecow/releases/download/v1.3.3/devicecow-agent-1.1.0.fpk",
+  "agentSha256": "293fa47cfe598a06e7dd550305c9693ffc2608c239b8ec78572b4080536d4aa1",
+  "publishedAt": "2026-11-29"
+}
